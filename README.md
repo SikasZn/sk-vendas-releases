@@ -71,7 +71,7 @@ Ele também guarda a ordem de venda, a data, a instalação agendada, o e-mail, 
 
 ### 🔎 Detalhes de cada venda
 
-Clique numa venda para ver tudo o que foi registrado: quando foi cadastrada, quando o status mudou pela última vez, os valores e o endereço. Ali também dá para editar os dados, deixar uma observação ou excluir a venda.
+Clique numa venda para ver tudo o que foi registrado: quando foi cadastrada, quando o status mudou pela última vez, os valores e o endereço. Ali também dá para editar os dados, **reagendar a instalação** (dia e horário), deixar uma observação ou excluir a venda.
 
 <p align="center">
   <img src="imagens/detalhes.png" alt="Detalhes de uma venda" width="900">
@@ -93,6 +93,20 @@ Também mostra:
 - Quantas vendas **ainda não foram cadastradas no CRM**.
 
 Cada número abre a lista já filtrada.
+
+### 📅 Instalações
+
+Uma página só para as datas de instalação, logo abaixo do Dashboard no menu.
+
+- **Instalações de hoje:** as vendas com instalação marcada para o dia, em ordem de horário, com o endereço. Dá para mudar o status e o CRM direto na tabela. A lista vira sozinha à meia-noite.
+- **Todas as instalações:** cada venda com o dia da semana e uma etiqueta como **Hoje**, **Amanhã**, **Em 2 dias** ou **Há 3 dias**.
+  - Filtros por próximas, passadas ou todas, por status, e busca por nome, CPF, telefone, protocolo ou endereço.
+  - Se a data passou e a venda ainda não foi ativada, a etiqueta fica amarela.
+- A data vem sozinha do pedido colado. Se a instalação for remarcada, é só trocar nos detalhes da venda.
+
+<p align="center">
+  <img src="imagens/instalacoes.png" alt="Página de instalações" width="900">
+</p>
 
 ### 🌗 Tema claro e escuro
 
