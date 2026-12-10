@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -22 485 172" role="img" aria-label="SK VENDAS">
+  <defs><linearGradient id="verde-hclaro" gradientUnits="userSpaceOnUse" x1="0" y1="140" x2="0" y2="0">
+    <stop offset="0" stop-color="#047857"/>
+    <stop offset="0.5" stop-color="#059669"/>
+    <stop offset="1" stop-color="#4ADE80"/>
+  </linearGradient>
+      <clipPath id="clip-hclaro"><rect x="0" y="50" width="200" height="85"/></clipPath>
+      <mask id="corte-hclaro" maskUnits="userSpaceOnUse" x="-20" y="-40" width="240" height="190">
+         <rect x="-20" y="-40" width="240" height="190" fill="#fff"/>
+         <rect x="-20" y="104" width="240" height="4" fill="#000"/>
+       </mask></defs>
+  <g transform="translate(16 0) skewX(-12)" mask="url(#corte-hclaro)">
+        <g clip-path="url(#clip-hclaro)"><path d="M94 62 H42 A15 15 0 0 0 42 92 H68 A15.5 15.5 0 0 1 68 123 H14" fill="none" stroke="url(#verde-hclaro)" stroke-width="24" stroke-linejoin="miter"/><path d="M122 46 V139" fill="none" stroke="url(#verde-hclaro)" stroke-width="24" stroke-linejoin="miter"/><path d="M124 100 L178 44" fill="none" stroke="url(#verde-hclaro)" stroke-width="24" stroke-linejoin="miter"/><path d="M146 82 L188 139" fill="none" stroke="url(#verde-hclaro)" stroke-width="24" stroke-linejoin="miter"/></g>
+        <path d="M62 51 C62 36.8 60.1 26 65.24 15.2 C71.64 22.4 76.77 24.8 79.34 20 C83.2 8 87.1 -1.6 94.84 -10 C98.54 5.6 97.84 27.2 94 51 Z" fill="url(#verde-hclaro)"/><path d="M108 51 C108 35.04 106.6 22.8 110.92 10.56 C116.12 18.72 120.36 21.44 122.52 16 C125.8 2.4 129.4 -8.48 136.12 -18 C138.12 -0.32 137.12 24.16 134 51 Z" fill="url(#verde-hclaro)"/><path d="M154 51 C154 38.12 151.9 28.4 157.72 18.68 C164.92 25.16 170.71 27.32 173.62 23 C178 12.2 182.5 3.56 191.32 -4 C195.22 10.04 194.32 29.48 190 51 Z" fill="url(#verde-hclaro)"/>
+      </g>
+  <g transform="translate(10 0) skewX(-12)"><path d="M222 85 L238.5 135 L255 85 M292 89.5 H271.5 V130.5 H292 M271.5 109 H288.5 M308.5 135 V85 L330.5 135 V85 M351.5 89.5 H364 L372.5 98 V122 L364 130.5 H351.5 Z M389 135 L402.2 85 H408.8 L422 135 M393.49 118 H417.51 M463 85 H446 A12 12 0 0 0 446 109 H450 A13 13 0 0 1 450 135 H434" fill="none" stroke="#06140E" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter"/></g>
+</svg>
