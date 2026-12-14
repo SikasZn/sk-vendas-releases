@@ -49,7 +49,7 @@ Ele também guarda a ordem de venda, a data, a instalação agendada, o e-mail, 
 
 ### 🎨 Cores dos status
 
-Nos painéis, a linha inteira de cada venda fica pintada com a cor do status, como numa planilha. O status e o CRM (**SIM** / **NÃO**) mudam direto na linha.
+Cada status tem a sua cor, que aparece na caixa do status. As linhas ficam neutras, para a tela não ficar poluída. O status e o CRM (**Sim** / **Não**) mudam direto na linha.
 
 | Status | Cor |
 |---|---|
