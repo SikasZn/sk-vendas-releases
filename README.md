@@ -39,39 +39,61 @@ Copie o pedido inteiro do sistema e cole no app, com **Ctrl+V** ou com o botão 
 - **Telefone**, dando preferência ao celular
 - **Plano** selecionado
 - **Protocolo**
+- **Mensalidade com desconto:** o app calcula o valor do plano menos o desconto do plano. Por exemplo, *R$ 189,99 − R$ 80,00 = R$ 109,99 por 12 meses*. O desconto da taxa de habilitação não entra nessa conta.
 
-Ele também guarda a ordem de venda, a data, a instalação agendada, o e-mail, os valores e o endereço. Você pode corrigir qualquer campo antes de salvar. Se o protocolo ou o CPF já estiverem cadastrados, o app avisa, e não deixa salvar o mesmo protocolo duas vezes.
+Ele também guarda a ordem de venda, a data, a instalação agendada, o e-mail, o total da ordem e o endereço. Você pode corrigir qualquer campo antes de salvar. Se o protocolo ou o CPF já estiverem cadastrados, o app avisa, e não deixa salvar o mesmo protocolo duas vezes.
 
 <p align="center">
   <img src="imagens/nova-venda.png" alt="Tela de nova venda" width="900">
 </p>
 
-### 📑 Todas as vendas em uma lista
+### 🎨 Cores dos status
 
-- Mostra o **dia e a hora** em que cada venda foi cadastrada.
-- Você troca o **status** direto na lista:
+Nos painéis, a linha inteira de cada venda fica pintada com a cor do status, como numa planilha. O status e o CRM (**SIM** / **NÃO**) mudam direto na linha.
 
-| Status | Quando usar |
+| Status | Cor |
 |---|---|
-| 🟡 Aguardando biometria | A venda acabou de entrar |
-| 🔵 Aguardando ativação | Biometria feita, falta ativar |
-| 🟢 Ativado | Instalada |
-| 🔴 Cancelado | Cancelada |
-| 🟣 Desistência | O cliente desistiu |
-| 🟥 Canc. 30 dias | Cancelada dentro de 30 dias |
+| Aguardando biometria | 🔵 Azul |
+| Aguardando ativação | 🟡 Amarelo |
+| Executando | 🩷 Rosa |
+| Ativada | 🟢 Verde |
+| Cancelada | ⚪ Cinza |
+| Desistência | 🔴 Vermelho |
+| Canc. 30 dias | ⚫ Cinza-escuro |
 
-- O campo **Cadastrado no CRM** muda entre **Sim** e **Não** com um clique.
-- A busca encontra por nome, CPF, telefone, protocolo ou plano.
-- Os filtros separam por período (hoje, 7 dias, este mês), por status e por CRM.
-- Um clique no protocolo copia o número.
+### 🗓️ Vendas do dia e todas as vendas
+
+- **Vendas do dia:** as vendas de hoje. Muda sozinho para o dia seguinte à meia-noite, e as setas ‹ › ou o calendário mostram qualquer outro dia.
+- **Vendas:** todas as vendas, separadas automaticamente pelo dia em que foram feitas (por exemplo, *SEGUNDA - FEIRA - 07/12/2026*), com busca e filtros por período, status e CRM.
+- Colunas: nome, CPF, plano, mensalidade com desconto, instalação, CRM e status.
 
 <p align="center">
-  <img src="imagens/vendas.png" alt="Lista de vendas" width="900">
+  <img src="imagens/vendas-do-dia.png" alt="Vendas do dia" width="900">
+</p>
+
+<p align="center">
+  <img src="imagens/vendas.png" alt="Todas as vendas, separadas por dia" width="900">
+</p>
+
+### 📅 Instalações do dia e todas as instalações
+
+- **Instalações do dia:** as instalações de hoje, em ordem de horário, com uma coluna de **observações** para escrever direto na linha.
+- **Instalações:** todas as instalações, separadas automaticamente por data (*INSTALAÇÕES - 10/12/2026*), com etiquetas como **Hoje**, **Amanhã** ou **Em 2 dias**. Os filtros mostram as próximas, as passadas ou todas, e dá para filtrar por status e buscar.
+- Se a data passou e a venda ainda não foi ativada, a linha ganha a etiqueta **Atrasada**.
+
+**Reagendamento automático:** escreva na observação, por exemplo, *"Reagendar para dia 12/12"*. A instalação sai do dia atual e vai sozinha para 12/12, mantendo o horário. Também dá para escrever o horário novo (*"reagendar p/ 18/12 13:00 - 18:00"*).
+
+<p align="center">
+  <img src="imagens/instalacoes-do-dia.png" alt="Instalações do dia com observações" width="900">
+</p>
+
+<p align="center">
+  <img src="imagens/instalacoes.png" alt="Todas as instalações, separadas por data" width="900">
 </p>
 
 ### 🔎 Detalhes de cada venda
 
-Clique numa venda para ver tudo o que foi registrado: quando foi cadastrada, quando o status mudou pela última vez, os valores e o endereço. Ali também dá para editar os dados, **reagendar a instalação** (dia e horário), deixar uma observação ou excluir a venda.
+Clique numa venda para ver tudo o que foi registrado: quando foi cadastrada, quando o status mudou pela última vez, o valor do plano, o desconto e o endereço. Ali também dá para editar os dados, reagendar a instalação (dia e horário), deixar uma observação ou excluir a venda.
 
 <p align="center">
   <img src="imagens/detalhes.png" alt="Detalhes de uma venda" width="900">
@@ -82,31 +104,17 @@ Clique numa venda para ver tudo o que foi registrado: quando foi cadastrada, qua
 | Indicador | O que mostra |
 |---|---|
 | **Vendas cadastradas** | Total de vendas |
-| **Cadastradas hoje** | Vendas que entraram hoje |
-| **Instaladas** | Vendas com status Ativado |
+| **Vendas de hoje** | Vendas feitas hoje |
+| **Instaladas** | Vendas com status Ativada |
 | **Canceladas / desistência** | Cancelamentos, desistências e canc. 30 dias |
 
 Também mostra:
 
-- A lista das **vendas de hoje**.
-- A divisão por **status**.
-- Quantas vendas **ainda não foram cadastradas no CRM**.
+- A lista das vendas de hoje.
+- A divisão por status.
+- Quantas vendas ainda não foram cadastradas no CRM.
 
 Cada número abre a lista já filtrada.
-
-### 📅 Instalações
-
-Uma página só para as datas de instalação, logo abaixo do Dashboard no menu.
-
-- **Instalações de hoje:** as vendas com instalação marcada para o dia, em ordem de horário, com o endereço. Dá para mudar o status e o CRM direto na tabela. A lista vira sozinha à meia-noite.
-- **Todas as instalações:** cada venda com o dia da semana e uma etiqueta como **Hoje**, **Amanhã**, **Em 2 dias** ou **Há 3 dias**.
-  - Filtros por próximas, passadas ou todas, por status, e busca por nome, CPF, telefone, protocolo ou endereço.
-  - Se a data passou e a venda ainda não foi ativada, a etiqueta fica amarela.
-- A data vem sozinha do pedido colado. Se a instalação for remarcada, é só trocar nos detalhes da venda.
-
-<p align="center">
-  <img src="imagens/instalacoes.png" alt="Página de instalações" width="900">
-</p>
 
 ### 🌗 Tema claro e escuro
 
