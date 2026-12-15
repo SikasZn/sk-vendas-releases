@@ -65,7 +65,7 @@ Cada status tem a sua cor, que aparece na caixa do status. As linhas ficam neutr
 
 - **Vendas do dia:** as vendas de hoje. Muda sozinho para o dia seguinte à meia-noite, e as setas ‹ › ou o calendário mostram qualquer outro dia.
 - **Vendas:** todas as vendas, separadas automaticamente pelo dia em que foram feitas (por exemplo, *SEGUNDA - FEIRA - 07/12/2026*), com busca e filtros por período, status e CRM.
-- Colunas: nome, CPF, plano, mensalidade com desconto, instalação, CRM e status.
+- Colunas: nome (com telefone e plano), CPF, mensalidade com desconto, instalação, CRM, status e **observações**, que você escreve direto na linha. A busca também procura nas observações.
 
 <p align="center">
   <img src="imagens/vendas-do-dia.png" alt="Vendas do dia" width="900">
@@ -79,9 +79,12 @@ Cada status tem a sua cor, que aparece na caixa do status. As linhas ficam neutr
 
 - **Instalações do dia:** as instalações de hoje, em ordem de horário, com uma coluna de **observações** para escrever direto na linha.
 - **Instalações:** todas as instalações, separadas automaticamente por data (*INSTALAÇÕES - 10/12/2026*), com etiquetas como **Hoje**, **Amanhã** ou **Em 2 dias**. Os filtros mostram as próximas, as passadas ou todas, e dá para filtrar por status e buscar.
+- **Canceladas saem das instalações:** vendas com status Cancelada ou Canc. 30 dias deixam de aparecer aqui e continuam em Vendas. Se o status mudar de novo, elas voltam.
 - Se a data passou e a venda ainda não foi ativada, a linha ganha a etiqueta **Atrasada**.
 
-**Reagendamento automático:** escreva na observação, por exemplo, *"Reagendar para dia 12/12"*. A instalação sai do dia atual e vai sozinha para 12/12, mantendo o horário. Também dá para escrever o horário novo (*"reagendar p/ 18/12 13:00 - 18:00"*).
+**Reagendamento automático:** escreva na observação, por exemplo, *"Reagendar para dia 12/12"*. A instalação sai do dia atual e vai sozinha para 12/12, mantendo o horário. Também funciona só com o dia (*"Reagendar para dia 19"*), com **manhã** ou **tarde** (*"Reagendar 16/12 - Manhã"*) ou com o horário novo (*"reagendar p/ 18/12 13:00 - 18:00"*). Vale tanto em Instalações quanto em Vendas.
+
+**A data da venda não muda:** reagendar altera só a data da instalação. A data da venda aparece nas instalações, embaixo do CPF, e só muda se você a corrigir nos detalhes.
 
 <p align="center">
   <img src="imagens/instalacoes-do-dia.png" alt="Instalações do dia com observações" width="900">
