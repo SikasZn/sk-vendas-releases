@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://github.com/SikasZn/sk-vendas-releases/releases/latest"><b>Baixar para Windows</b></a> &nbsp;·&nbsp;
   <a href="https://wa.me/5544997109799?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20SB%20CRM."><b>Pedir acesso no WhatsApp</b></a> &nbsp;·&nbsp;
+  <a href="https://sbpoint.pages.dev/"><b>Site</b></a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/s.b.point/"><b>Instagram</b></a>
 </p>
 
@@ -63,6 +64,8 @@ As versões novas chegam sozinhas, sem precisar baixar de novo.
 Nome, logo, cores e funções podem ser adaptados ao seu negócio. Fale com a gente no WhatsApp, [(44) 99710-9799](https://wa.me/5544997109799?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20SB%20CRM.), ou no Instagram, [@s.b.point](https://www.instagram.com/s.b.point/).
 
 ## Conheça a linha SB
+
+Teste as demonstrações dos seis aplicativos no site: [sbpoint.pages.dev](https://sbpoint.pages.dev/).
 
 | Aplicativo | Para quê |
 |---|---|
