@@ -10,7 +10,8 @@
 
 <p align="center">
   <a href="https://github.com/SikasZn/sk-vendas-releases/releases/latest"><b>Baixar para Windows</b></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/s.b.point/"><b>Pedir acesso</b></a>
+  <a href="https://wa.me/5544997109799?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20SB%20CRM."><b>Pedir acesso no WhatsApp</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/s.b.point/"><b>Instagram</b></a>
 </p>
 
 Cole o texto do pedido e o cadastro se preenche: nome, CPF, telefone, plano, protocolo e instalação. Depois é só acompanhar cada venda até ela ser ativada.
@@ -59,7 +60,7 @@ As versões novas chegam sozinhas, sem precisar baixar de novo.
 
 ## Com a cara da sua empresa
 
-Nome, logo, cores e funções podem ser adaptados ao seu negócio. Fale com a gente no Instagram: [@s.b.point](https://www.instagram.com/s.b.point/).
+Nome, logo, cores e funções podem ser adaptados ao seu negócio. Fale com a gente no WhatsApp, [(44) 99710-9799](https://wa.me/5544997109799?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20SB%20CRM.), ou no Instagram, [@s.b.point](https://www.instagram.com/s.b.point/).
 
 ## Conheça a linha SB
 
